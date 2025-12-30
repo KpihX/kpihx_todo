@@ -1,0 +1,15 @@
+# Git
+.git
+.gitignore
+
+# Docker
+.dockerignore
+Dockerfile
+
+# Python build artifacts, cache, and virtual environments
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info
+.venv

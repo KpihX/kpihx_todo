@@ -1,0 +1,7 @@
+services:
+  todo:
+    build: .
+    image: kpihx-todo:latest
+    container_name: todo
+    volumes:
+      - ~/.todo_cli.json:/root/.todo_cli.json

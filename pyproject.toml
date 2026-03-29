@@ -1,6 +1,6 @@
 [project]
-name = "kpihx-todo"
-version = "0.4.0"
+name = "k-todo"
+version = "0.5.0"
 description = "A modern and productive CLI for managing your daily tasks."
 readme = "README.md"
 authors = [
@@ -13,7 +13,13 @@ dependencies = [
 ]
 
 [project.scripts]
-todo = "kpihx_todo.cli:main"
+todo = "todo.cli:main"
+
+[tool.uv]
+package = true
+
+[tool.uv.build-backend]
+module-name = "todo"
 
 [build-system]
 requires = [

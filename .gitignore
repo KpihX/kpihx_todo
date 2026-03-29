@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Agent context (local only)
+.agents/
